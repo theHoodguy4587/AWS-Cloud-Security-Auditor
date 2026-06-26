@@ -1,0 +1,4 @@
+Resource,Issue,Severity
+TEST_IAM_USER,TEST IAM FINDING - Admin privilege detected (DEBUG),HIGH
+TEST_S3_BUCKET,TEST S3 FINDING - Public bucket detected (DEBUG),HIGH
+TEST_SECURITY_GROUP,TEST SG FINDING - Open port 22 to 0.0.0.0/0 (DEBUG),HIGH
